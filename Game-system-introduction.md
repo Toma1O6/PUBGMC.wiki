@@ -17,8 +17,8 @@ Creation/Change of game lobby is handled by `/game lobby <xCenter> <yCenter> <zC
 Game maps are playable areas for all games. Every map has to have unique name for identification and maps cannot overlap each other! Maps also hold various game point such as spawns, points of interest, capture zones and more.
 
 There are 2 ways to create new game map, both via command:
-- `/game map <mapName> create center <centerX> <centerZ> <radius>` - By registering map center
-- `/game map <mapName> create corners <corner1x> <corner1z> <corner2x> <corner2z>` - By registering 2 known edges as map corners
+- `/game map create <mapName> center <centerX> <centerZ> <radius>` - By registering map center
+- `/game map create <mapName> corners <corner1x> <corner1z> <corner2x> <corner2z>` - By registering 2 known edges as map corners
 
 #### POI Creation
 Various game map point such as spawners, capture zones can be created and managed via creative mode items (from Map Accessories)
