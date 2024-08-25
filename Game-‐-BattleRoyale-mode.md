@@ -24,10 +24,10 @@ Default configuration file: `/pubgmc/game_configs/pubgmc_battle_royale.json`
 - allowAi: `boolean`, default `true` - If missing player slots can be filled with AI entities
 - allowAiCompanions: `boolean`, default `true` - If missing player slots within teams can be filled with AI entities
 - aiSpawnInterval: `int <100;...>`, default `300` - Delay between single AI team spawns. Multiplied by team size, so for 4-member team the value will be 1200
-- initialAiSpawnDelay: `int <0;...>, default `1200` - Delay before first AI team is spawned
+- initialAiSpawnDelay: `int <0;...>`, default `1200` - Delay before first AI team is spawned
 - zonePhases: `[list{map}]`
   - shrinkScale: `float <0.0;1.0>`, default `0.5` - How much will current playzone shrink - 0.5 = 50% of current size
-  - damage: `float <0.0;...>, default `2.0` - How much damage will be applied when entity is outside playzone
+  - damage: `float <0.0;...>`, default `2.0` - How much damage will be applied when entity is outside playzone
   - damageInterval: `int <-1;...>`, default `20` - How often will be the damage amount applied
   - shrinkTime: `int <0;...>`, default `600` - How long will the shrink phase take
   - shrinkDelay: `int <0;...>`, default `600` - How long will the playzone wait before starting to shrink
