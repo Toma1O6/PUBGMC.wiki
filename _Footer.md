@@ -1,0 +1,1 @@
+If you encounter any issue with configuration of custom game then please contact us on our [Discord Server](https://discord.gg/WEFYxwS8E3)
