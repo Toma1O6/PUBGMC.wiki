@@ -25,6 +25,7 @@ Default configuration file: `/pubgmc/game_configs/pubgmc_battle_royale.json`
 - allowAiCompanions: `boolean`, default `true` - If missing player slots within teams can be filled with AI entities
 - aiSpawnInterval: `int <100;...>`, default `300` - Delay between single AI team spawns. Multiplied by team size, so for 4-member team the value will be 1200
 - initialAiSpawnDelay: `int <0;...>`, default `1200` - Delay before first AI team is spawned
+- displayChatDeathMessages: `boolean`, default `false` - Player deaths will be displayed in chat
 - zonePhases: `[list{map}]`
   - shrinkScale: `float <0.0;1.0>`, default `0.5` - How much will current playzone shrink - 0.5 = 50% of current size
   - damage: `float <0.0;...>`, default `2.0` - How much damage will be applied when entity is outside playzone
@@ -34,6 +35,9 @@ Default configuration file: `/pubgmc/game_configs/pubgmc_battle_royale.json`
   - airdropTrigger: `AirdropTrigger [NONE, ANY, ON_SHRINK_START, ON_SHRINK_END]`, default `ON_SHRINK_END` - When will the airdrop spawn be triggered within this playzone phase
 
 ### Schema changelog
+#### 1.10.2
+- Added `displayChatDeathMessages`
+
 #### 1.10.1
 - Added `planeFlightDelay`
 - Added `zonePhases.airdropTrigger`
